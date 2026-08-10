@@ -109,7 +109,7 @@
       "executor": "@nx/web:file-server",
       "options": {
         "buildTarget": "saho-hr:build",
-        "port": 4200,
+        "port": 4202,
         "staticFilePath": "dist/saho-hr/browser",
         "spa": true
       }

@@ -15,7 +15,9 @@
     "skipDefaultLibCheck": true,
     "strict": true,
     "paths": {
-      "@saho-hr/feature-employee": ["./libs/feature-employee/src/index.ts"]
+      "@saho-hr/feature-employee": ["./libs/feature-employee/src/index.ts"],
+      "@saho/core": ["../saho-shared/libs/core/src/index.ts", "./node_modules/@saho/core"],
+      "@saho/ui": ["../saho-shared/libs/ui/src/index.ts", "./node_modules/@saho/ui"]
     }
   },
   "exclude": ["node_modules", "tmp"]

@@ -7,6 +7,16 @@
     "build": "nx build",
     "test": "nx test"
   },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "less",
+      "nx",
+      "@swc/core",
+      "@lmdb/lmdb-darwin-arm64",
+      "lmdb"
+    ]
+  },
   "private": true,
   "dependencies": {
     "@saho/core": "link:../saho-shared/dist/libs/core",

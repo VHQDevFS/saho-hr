@@ -17,6 +17,8 @@ module.exports = withNativeFederation({
       strictVersion: false,
       requiredVersion: 'auto',
     }),
+    '@saho/core': { singleton: true, strictVersion: false, requiredVersion: 'auto' },
+    '@saho/ui': { singleton: true, strictVersion: false, requiredVersion: 'auto' },
   },
 
   skip: ['rxjs/ajax', 'rxjs/fetch', 'rxjs/testing', 'rxjs/webSocket'],

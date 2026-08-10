@@ -9,6 +9,11 @@
   "include": [
     "src/**/*.ts"
   ],
+  "references": [
+    {
+      "path": "./libs/feature-employee/tsconfig.lib.json"
+    }
+  ],
   "exclude": [
     "src/**/*.spec.ts",
     "src/**/*.test.ts"
